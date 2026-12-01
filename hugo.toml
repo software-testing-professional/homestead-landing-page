@@ -1,0 +1,11 @@
+baseURL = "/"
+locale = "en-US"
+title = "Homestead"
+theme = "bootstrap-bp-hugo-startpage"
+disableKinds = ["RSS", "sitemap", "taxonomy", "term"]
+
+[params]
+  description = "A starting point for homestead applications and services."
+  welcomeText = "Homestead"
+  tagline = "Your homestead, all in one place"
+  startPageColumns = true
